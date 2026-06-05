@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.proteintracker'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.proteintracker"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // AppCompat - base activity support
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+
+    // Material Design components
+    implementation 'com.google.android.material:material:1.11.0'
+
+    // CardView for goal selection and info cards
+    implementation 'androidx.cardview:cardview:1.0.0'
+
+    // RecyclerView for meal log list
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+
+    // ConstraintLayout
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // Core KTX (optional but recommended)
+    implementation 'androidx.core:core-ktx:1.12.0'
+}
